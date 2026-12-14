@@ -1,0 +1,402 @@
+[
+    {
+        "ticker": "AAPL",
+        "company": "Apple Inc."
+    },
+    {
+        "ticker": "MSFT",
+        "company": "Microsoft Corporation"
+    },
+    {
+        "ticker": "NVDA",
+        "company": "NVIDIA Corporation"
+    },
+    {
+        "ticker": "GOOGL",
+        "company": "Alphabet Inc. (Class A)"
+    },
+    {
+        "ticker": "GOOG",
+        "company": "Alphabet Inc. (Class C)"
+    },
+    {
+        "ticker": "AMZN",
+        "company": "Amazon.com, Inc."
+    },
+    {
+        "ticker": "META",
+        "company": "Meta Platforms, Inc."
+    },
+    {
+        "ticker": "TSLA",
+        "company": "Tesla, Inc."
+    },
+    {
+        "ticker": "AVGO",
+        "company": "Broadcom Inc."
+    },
+    {
+        "ticker": "BRK.B",
+        "company": "Berkshire Hathaway Inc. (Class B)"
+    },
+    {
+        "ticker": "LLY",
+        "company": "Eli Lilly and Company"
+    },
+    {
+        "ticker": "WMT",
+        "company": "Walmart Inc."
+    },
+    {
+        "ticker": "JPM",
+        "company": "JPMorgan Chase & Co."
+    },
+    {
+        "ticker": "V",
+        "company": "Visa Inc."
+    },
+    {
+        "ticker": "MA",
+        "company": "Mastercard Incorporated"
+    },
+    {
+        "ticker": "XOM",
+        "company": "Exxon Mobil Corporation"
+    },
+    {
+        "ticker": "UNH",
+        "company": "UnitedHealth Group Incorporated"
+    },
+    {
+        "ticker": "ORCL",
+        "company": "Oracle Corporation"
+    },
+    {
+        "ticker": "JNJ",
+        "company": "Johnson & Johnson"
+    },
+    {
+        "ticker": "COST",
+        "company": "Costco Wholesale Corporation"
+    },
+    {
+        "ticker": "PG",
+        "company": "The Procter & Gamble Company"
+    },
+    {
+        "ticker": "HD",
+        "company": "The Home Depot, Inc."
+    },
+    {
+        "ticker": "NFLX",
+        "company": "Netflix, Inc."
+    },
+    {
+        "ticker": "BAC",
+        "company": "Bank of America Corporation"
+    },
+    {
+        "ticker": "ABBV",
+        "company": "AbbVie Inc."
+    },
+    {
+        "ticker": "KO",
+        "company": "The Coca-Cola Company"
+    },
+    {
+        "ticker": "CVX",
+        "company": "Chevron Corporation"
+    },
+    {
+        "ticker": "CRM",
+        "company": "Salesforce, Inc."
+    },
+    {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices, Inc."
+    },
+    {
+        "ticker": "TMUS",
+        "company": "T-Mobile US, Inc."
+    },
+    {
+        "ticker": "PEP",
+        "company": "PepsiCo, Inc."
+    },
+    {
+        "ticker": "MRK",
+        "company": "Merck & Co., Inc."
+    },
+    {
+        "ticker": "CSCO",
+        "company": "Cisco Systems, Inc."
+    },
+    {
+        "ticker": "WFC",
+        "company": "Wells Fargo & Company"
+    },
+    {
+        "ticker": "ACN",
+        "company": "Accenture plc"
+    },
+    {
+        "ticker": "ABT",
+        "company": "Abbott Laboratories"
+    },
+    {
+        "ticker": "LIN",
+        "company": "Linde plc"
+    },
+    {
+        "ticker": "ADBE",
+        "company": "Adobe Inc."
+    },
+    {
+        "ticker": "MCD",
+        "company": "McDonald's Corporation"
+    },
+    {
+        "ticker": "IBM",
+        "company": "International Business Machines Corporation"
+    },
+    {
+        "ticker": "TMO",
+        "company": "Thermo Fisher Scientific Inc."
+    },
+    {
+        "ticker": "PM",
+        "company": "Philip Morris International Inc."
+    },
+    {
+        "ticker": "CAT",
+        "company": "Caterpillar Inc."
+    },
+    {
+        "ticker": "GE",
+        "company": "GE Aerospace"
+    },
+    {
+        "ticker": "INTU",
+        "company": "Intuit Inc."
+    },
+    {
+        "ticker": "DIS",
+        "company": "The Walt Disney Company"
+    },
+    {
+        "ticker": "AXP",
+        "company": "American Express Company"
+    },
+    {
+        "ticker": "VZ",
+        "company": "Verizon Communications Inc."
+    },
+    {
+        "ticker": "ISRG",
+        "company": "Intuitive Surgical, Inc."
+    },
+    {
+        "ticker": "TXN",
+        "company": "Texas Instruments Incorporated"
+    },
+    {
+        "ticker": "T",
+        "company": "AT&T Inc."
+    },
+    {
+        "ticker": "GS",
+        "company": "The Goldman Sachs Group, Inc."
+    },
+    {
+        "ticker": "RTX",
+        "company": "RTX Corporation"
+    },
+    {
+        "ticker": "PFE",
+        "company": "Pfizer Inc."
+    },
+    {
+        "ticker": "MS",
+        "company": "Morgan Stanley"
+    },
+    {
+        "ticker": "QCOM",
+        "company": "QUALCOMM Incorporated"
+    },
+    {
+        "ticker": "NOW",
+        "company": "ServiceNow, Inc."
+    },
+    {
+        "ticker": "UBER",
+        "company": "Uber Technologies, Inc."
+    },
+    {
+        "ticker": "AMGN",
+        "company": "Amgen Inc."
+    },
+    {
+        "ticker": "SPGI",
+        "company": "S&P Global Inc."
+    },
+    {
+        "ticker": "BKNG",
+        "company": "Booking Holdings Inc."
+    },
+    {
+        "ticker": "PLTR",
+        "company": "Palantir Technologies Inc."
+    },
+    {
+        "ticker": "SCHW",
+        "company": "The Charles Schwab Corporation"
+    },
+    {
+        "ticker": "NEE",
+        "company": "NextEra Energy, Inc."
+    },
+    {
+        "ticker": "UNP",
+        "company": "Union Pacific Corporation"
+    },
+    {
+        "ticker": "PGR",
+        "company": "The Progressive Corporation"
+    },
+    {
+        "ticker": "BLK",
+        "company": "BlackRock, Inc."
+    },
+    {
+        "ticker": "LOW",
+        "company": "Lowe's Companies, Inc."
+    },
+    {
+        "ticker": "HON",
+        "company": "Honeywell International Inc."
+    },
+    {
+        "ticker": "SYK",
+        "company": "Stryker Corporation"
+    },
+    {
+        "ticker": "BA",
+        "company": "The Boeing Company"
+    },
+    {
+        "ticker": "DE",
+        "company": "Deere & Company"
+    },
+    {
+        "ticker": "C",
+        "company": "Citigroup Inc."
+    },
+    {
+        "ticker": "CMCSA",
+        "company": "Comcast Corporation"
+    },
+    {
+        "ticker": "ETN",
+        "company": "Eaton Corporation plc"
+    },
+    {
+        "ticker": "TJX",
+        "company": "The TJX Companies, Inc."
+    },
+    {
+        "ticker": "MDT",
+        "company": "Medtronic plc"
+    },
+    {
+        "ticker": "ADP",
+        "company": "Automatic Data Processing, Inc."
+    },
+    {
+        "ticker": "PANW",
+        "company": "Palo Alto Networks, Inc."
+    },
+    {
+        "ticker": "VRTX",
+        "company": "Vertex Pharmaceuticals Incorporated"
+    },
+    {
+        "ticker": "COP",
+        "company": "ConocoPhillips"
+    },
+    {
+        "ticker": "ANET",
+        "company": "Arista Networks, Inc."
+    },
+    {
+        "ticker": "ELV",
+        "company": "Elevance Health, Inc."
+    },
+    {
+        "ticker": "KKR",
+        "company": "KKR & Co. Inc."
+    },
+    {
+        "ticker": "BSX",
+        "company": "Boston Scientific Corporation"
+    },
+    {
+        "ticker": "NKE",
+        "company": "NIKE, Inc."
+    },
+    {
+        "ticker": "CB",
+        "company": "Chubb Limited"
+    },
+    {
+        "ticker": "AMAT",
+        "company": "Applied Materials, Inc."
+    },
+    {
+        "ticker": "SBUX",
+        "company": "Starbucks Corporation"
+    },
+    {
+        "ticker": "MMC",
+        "company": "Marsh & McLennan Companies, Inc."
+    },
+    {
+        "ticker": "PYPL",
+        "company": "PayPal Holdings, Inc."
+    },
+    {
+        "ticker": "PLD",
+        "company": "Prologis, Inc."
+    },
+    {
+        "ticker": "INTC",
+        "company": "Intel Corporation"
+    },
+    {
+        "ticker": "MU",
+        "company": "Micron Technology, Inc."
+    },
+    {
+        "ticker": "LMT",
+        "company": "Lockheed Martin Corporation"
+    },
+    {
+        "ticker": "ADI",
+        "company": "Analog Devices, Inc."
+    },
+    {
+        "ticker": "UPS",
+        "company": "United Parcel Service, Inc."
+    },
+    {
+        "ticker": "GILD",
+        "company": "Gilead Sciences, Inc."
+    },
+    {
+        "ticker": "MO",
+        "company": "Altria Group, Inc."
+    },
+    {
+        "ticker": "CI",
+        "company": "The Cigna Group"
+    }
+]

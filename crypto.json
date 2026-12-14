@@ -1,0 +1,162 @@
+[
+    {
+        "symbol": "BTCUSDT",
+        "name": "Bitcoin"
+    },
+    {
+        "symbol": "ETHUSDT",
+        "name": "Ethereum"
+    },
+    {
+        "symbol": "BNBUSDT",
+        "name": "BNB"
+    },
+    {
+        "symbol": "XRPUSDT",
+        "name": "XRP"
+    },
+    {
+        "symbol": "SOLUSDT",
+        "name": "Solana"
+    },
+    {
+        "symbol": "ADAUSDT",
+        "name": "Cardano"
+    },
+    {
+        "symbol": "DOGEUSDT",
+        "name": "Dogecoin"
+    },
+    {
+        "symbol": "TRXUSDT",
+        "name": "TRON"
+    },
+    {
+        "symbol": "AVAXUSDT",
+        "name": "Avalanche"
+    },
+    {
+        "symbol": "LINKUSDT",
+        "name": "Chainlink"
+    },
+    {
+        "symbol": "DOTUSDT",
+        "name": "Polkadot"
+    },
+    {
+        "symbol": "LTCUSDT",
+        "name": "Litecoin"
+    },
+    {
+        "symbol": "BCHUSDT",
+        "name": "Bitcoin Cash"
+    },
+    {
+        "symbol": "TONUSDT",
+        "name": "Toncoin"
+    },
+    {
+        "symbol": "SUIUSDT",
+        "name": "Sui"
+    },
+    {
+        "symbol": "NEARUSDT",
+        "name": "NEAR Protocol"
+    },
+    {
+        "symbol": "APTUSDT",
+        "name": "Aptos"
+    },
+    {
+        "symbol": "ARBUSDT",
+        "name": "Arbitrum"
+    },
+    {
+        "symbol": "OPUSDT",
+        "name": "Optimism"
+    },
+    {
+        "symbol": "INJUSDT",
+        "name": "Injective"
+    },
+    {
+        "symbol": "ATOMUSDT",
+        "name": "Cosmos"
+    },
+    {
+        "symbol": "ETCUSDT",
+        "name": "Ethereum Classic"
+    },
+    {
+        "symbol": "FILUSDT",
+        "name": "Filecoin"
+    },
+    {
+        "symbol": "ICPUSDT",
+        "name": "Internet Computer"
+    },
+    {
+        "symbol": "RENDERUSDT",
+        "name": "Render"
+    },
+    {
+        "symbol": "FETUSDT",
+        "name": "Artificial Superintelligence Alliance"
+    },
+    {
+        "symbol": "AAVEUSDT",
+        "name": "Aave"
+    },
+    {
+        "symbol": "UNIUSDT",
+        "name": "Uniswap"
+    },
+    {
+        "symbol": "SHIBUSDT",
+        "name": "Shiba Inu"
+    },
+    {
+        "symbol": "PEPEUSDT",
+        "name": "Pepe"
+    },
+    {
+        "symbol": "WIFUSDT",
+        "name": "dogwifhat"
+    },
+    {
+        "symbol": "FLOKIUSDT",
+        "name": "Floki"
+    },
+    {
+        "symbol": "XLMUSDT",
+        "name": "Stellar"
+    },
+    {
+        "symbol": "HBARUSDT",
+        "name": "Hedera"
+    },
+    {
+        "symbol": "VETUSDT",
+        "name": "VeChain"
+    },
+    {
+        "symbol": "ALGOUSDT",
+        "name": "Algorand"
+    },
+    {
+        "symbol": "GRTUSDT",
+        "name": "The Graph"
+    },
+    {
+        "symbol": "MKRUSDT",
+        "name": "Maker"
+    },
+    {
+        "symbol": "CRVUSDT",
+        "name": "Curve DAO Token"
+    },
+    {
+        "symbol": "SEIUSDT",
+        "name": "Sei"
+    }
+]
